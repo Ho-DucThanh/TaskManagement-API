@@ -13,6 +13,7 @@ import java.util.Objects;
 @NoArgsConstructor
 @AllArgsConstructor
 public class UserRoleId implements Serializable {
+    private static final long serialVersionUID = 1L;
 
     @Column(name = "user_id")
     private Integer userId;

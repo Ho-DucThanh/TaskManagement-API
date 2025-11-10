@@ -13,6 +13,7 @@ import java.util.Objects;
 @NoArgsConstructor
 @AllArgsConstructor
 public class TaskTagId implements Serializable {
+    private static final long serialVersionUID = 1L;
     @Column(name = "task_id")
     private Integer taskId;
 
